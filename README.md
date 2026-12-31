@@ -16,12 +16,6 @@
   <img src="https://img.shields.io/badge/Version-2.0.0-1C1C1E?style=for-the-badge" alt="Version 2.0.0" />
 </p>
 
-<p>
-  <a href="https://atomglide.com"><img src="https://img.shields.io/badge/AtomGlide-atomglide.com-1C1C1E?style=for-the-badge&logo=safari&logoColor=FED42B" alt="AtomGlide" /></a>
-  <a href="https://github.com/dkhorov/patifon"><img src="https://img.shields.io/badge/GitHub-dkhorov%2Fpatifon-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="#интерфейс"><img src="https://img.shields.io/badge/Скриншоты-Интерфейс-2C2C2E?style=for-the-badge" alt="Интерфейс" /></a>
-  <a href="#сборка-и-запуск"><img src="https://img.shields.io/badge/Сборка-Быстрый%20старт-FED42B?style=for-the-badge&logoColor=black" alt="Сборка и запуск" /></a>
-</p>
 
 </div>
 
